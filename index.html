@@ -108,10 +108,7 @@ Q('comments','Any suggestions for the Maktab?','area')]}
 ];
 const idx=id=>PAGES.findIndex(p=>p.id===id);
 const ENDPOINT='https://script.google.com/macros/s/AKfycbw-y80jIQRvmzypyNid01dV6KGwqF5IJt_VPiplPwOXgsGZV2R-FWaMBVo1Sx90l6Ro/exec';
-const LS=(k,v)=>{try{if(v===undefined)return localStorage.getItem(k);localStorage.setItem(k,v);}catch(e){return null;}};
-const EDIT=/edit/i.test(location.hash+location.search)||LS('devmode')==='1';
-addEventListener('hashchange',()=>location.reload());
-addEventListener('keydown',e=>{if(e.shiftKey&&(e.ctrlKey||e.altKey||e.metaKey)&&e.code==='KeyD'){LS('devmode',LS('devmode')==='1'?'0':'1');location.reload();}}); let ALL=false;
+const EDIT=false; let ALL=false;
 const STOP=v=>v===FULL||v==="Not interested";
 const FULL="Full-day madrasa (about 8:00 am to 3:00 or 4:00 pm) (Inshallah, in discussion for next year)";
 const A={}; let cur=0; const stack=[];
