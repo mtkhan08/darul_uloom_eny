@@ -24,6 +24,7 @@ var COLUMNS = [
   { key: 'How are you connected to Masjid An Namirah?', header: 'Connection to Masjid', width: 220 },
   { key: 'Your address, ZIP code, or nearest intersection', header: 'Address / ZIP', width: 160 },
   { key: 'Do you have children ages 5–14 you would like to enroll in the maktab?', header: 'Has Children 5–14', width: 160 },
+  { key: 'Which program would you enroll your children in? (tick all that apply) (boys ages 5–14, girls ages 5–10)', header: 'Enroll In', width: 260 },
   { key: 'Which type of program would you prefer for your children?', header: 'Program Preference', width: 260 },
   { key: 'How many children would you enroll?', header: '# Children', width: 90 },
   { key: 'Child 1', header: 'Child 1', width: 220 },
